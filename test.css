@@ -18,9 +18,9 @@
   --forest: #4e6a50;
   --brick: #8b3a31;
 
-  --font-body: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-script: "Marck Script", "Segoe Script", cursive;
+  --font-body: "Times New Roman", Times, serif;
+  --font-display: "Times New Roman", Times, serif;
+  --font-script: "Times New Roman", Times, serif;
 
   --radius: 22px;
   --shadow-soft: 0 24px 60px -40px rgba(60, 40, 20, 0.55);
@@ -45,8 +45,9 @@ body {
     radial-gradient(1100px 560px at 88% -8%, rgba(176, 138, 79, 0.16), transparent 62%),
     radial-gradient(900px 520px at -8% 22%, rgba(141, 91, 119, 0.08), transparent 60%);
   background-repeat: no-repeat;
-  color: var(--ink);
+  color: #6d4f3c;
   font-family: var(--font-body);
+  font-style: italic;
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -145,7 +146,7 @@ a {
   align-items: center;
   gap: 10px;
   text-decoration: none;
-  color: var(--ink);
+  color: #6d4f3c;
   flex-shrink: 0;
 }
 
@@ -164,18 +165,18 @@ a {
 .brand__name {
   font-family: var(--font-script);
   font-size: 24px;
+  color: #6d4f3c;
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: 0.01em;
 }
 
 .brand__note {
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 500;
   line-height: 1;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--muted-soft);
+  color: #6d4f3c;
 }
 
 .nav {
@@ -188,11 +189,11 @@ a {
   position: relative;
   padding: 6px 0;
   font-family: var(--font-script);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.02em;
   text-decoration: none;
-  color: #4a382c;
+  color: #6d4f3c;
   transition: color 0.2s ease;
 }
 
@@ -207,7 +208,7 @@ a {
 }
 
 .nav a:hover {
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .nav a:hover::after {
@@ -256,11 +257,10 @@ a {
   align-items: center;
   gap: 10px;
   margin: 0 0 18px;
-  font-size: 10.5px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .eyebrow::before {
@@ -274,7 +274,7 @@ a {
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .section-head {
@@ -291,8 +291,8 @@ a {
 .section-head h2 {
   margin: 0 0 16px;
   font-family: var(--font-display);
-  font-size: clamp(34px, 4.4vw, 56px);
-  font-weight: 500;
+  font-size: 24px;
+  font-weight: 600;
   line-height: 1.04;
   letter-spacing: -0.015em;
 }
@@ -300,9 +300,9 @@ a {
 .section-head__sub {
   max-width: 62ch;
   margin: 0;
-  font-size: 15.5px;
+  font-size: 18px;
   line-height: 1.7;
-  color: var(--muted);
+  color: #6d4f3c;
 }
 
 .idea-text {
@@ -332,9 +332,9 @@ a {
   justify-content: center;
   gap: 10px;
   margin: 18px 0 0;
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 0.22em;
-  color: var(--muted-soft);
+  color: #6d4f3c;
 }
 
 .year-dot {
@@ -365,25 +365,25 @@ a {
 }
 
 .btn--primary {
-  background: var(--ink);
+  background: #6d4f3c;
   color: var(--cream);
 }
 
 .btn--primary:hover {
   background: var(--ochre-deep);
-  border-color: var(--ochre-deep);
+  border-color: #6d4f3c;
   transform: translateY(-2px);
 }
 
 .btn--ghost {
   background: transparent;
   border-color: rgba(46, 33, 27, 0.28);
-  color: var(--ink);
+  color: #6d4f3c;
 }
 
 .btn--ghost:hover {
   background: var(--ink);
-  border-color: var(--ink);
+  border-color: #6d4f3c;
   color: var(--cream);
   transform: translateY(-2px);
 }
@@ -422,7 +422,7 @@ a {
   display: block;
   font-style: italic;
   font-weight: 500;
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .hero__quote {
@@ -439,7 +439,7 @@ a {
   margin: 0 0 30px;
   font-size: clamp(15px, 1.15vw, 16.5px);
   line-height: 1.7;
-  color: var(--muted);
+  color: #6d4f3c;
 }
 
 .hero__actions {
@@ -453,12 +453,12 @@ a {
   font-size: 10.5px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--muted-soft);
+  color: #6d4f3c;
 }
 
 .hero__meta span {
   padding: 0 4px;
-  color: var(--ochre);
+  color: #6d4f3c;
 }
 
 .hero__media {
@@ -526,7 +526,7 @@ a {
 }
 
 .stitch {
-  margin-top: clamp(48px, 7vw, 88px);
+  margin-top: clamp(70px, 7vw, 88px);
   border-top: 2px dashed var(--line-strong);
 }
 
@@ -545,6 +545,7 @@ a {
 
 .section--categories {
   padding-top: clamp(48px, 6.5vw, 82px);
+  padding-bottom: 0;
 }
 
 /* ---------- Category cards ---------- */
@@ -603,15 +604,15 @@ a {
 
 .cat-card__title {
   font-family: var(--font-display);
-  font-size: 27px;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 500;
   line-height: 1;
 }
 
 .cat-card__text {
-  font-size: 13.5px;
+  font-size: 16px;
   line-height: 1.55;
-  color: var(--muted);
+  color: #6d4f3c;
 }
 
 .cat-card__link {
@@ -621,10 +622,10 @@ a {
   margin-top: auto;
   padding-top: 16px;
   font-family: var(--font-script);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 400;
   letter-spacing: 0.02em;
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .cat-card__link::after {
@@ -656,9 +657,9 @@ a {
   border: 1px solid var(--line);
   border-radius: 999px;
   background: rgba(255, 250, 241, 0.7);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.04em;
-  color: #5a4537;
+  color: #6d4f3c;
 }
 
 .chip i {
@@ -716,7 +717,7 @@ a {
   height: 34px;
   border-radius: 50%;
   background: rgba(255, 249, 239, 0.94);
-  color: #3a2a20;
+  color: #6d4f3c;
   font-family: var(--font-body);
   font-size: 18px;
   line-height: 1;
@@ -785,7 +786,7 @@ a {
 
 .price-card__title {
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 600;
 }
 
@@ -809,23 +810,23 @@ a {
 }
 
 .price-row__name {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 500;
   line-height: 1.4;
 }
 
 .price-row__size {
-  font-size: 12.5px;
+  font-size: 16px;
   line-height: 1.4;
   text-align: right;
-  color: var(--muted-soft);
+  color: #6d4f3c;
 }
 
 .price-card__note {
   margin: 18px 0 0;
-  font-size: 12.5px;
+  font-size: 14px;
   line-height: 1.6;
-  color: var(--muted);
+  color: #6d4f3c;
 }
 
 /* ---------- Quote ---------- */
@@ -865,7 +866,7 @@ a {
   max-width: 920px;
   margin: 0 auto;
   font-family: var(--font-script);
-  font-size: clamp(23px, 3.1vw, 40px);
+  font-size: clamp(20px, 2vw, 25px);
   font-weight: 400;
   line-height: 1.38;
   color: #fff6e8;
@@ -916,7 +917,7 @@ a {
 .footer__name {
   margin: 0 0 28px;
   font-family: var(--font-script);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   letter-spacing: 0.02em;
   color: rgba(246, 236, 220, 0.55);
@@ -933,7 +934,7 @@ a {
 
 .footer__nav a {
   font-family: var(--font-script);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.02em;
   text-decoration: none;
@@ -951,7 +952,7 @@ a {
   justify-content: space-between;
   gap: 12px;
   margin-top: 26px;
-  font-size: 10.5px;
+  font-size: 14px;
   letter-spacing: 0.04em;
   color: rgba(246, 236, 220, 0.55);
 }
@@ -1038,7 +1039,7 @@ a {
 .lightbox__nav:hover {
   background: var(--cream);
   border-color: var(--cream);
-  color: var(--ink);
+  color: #6d4f3c;
 }
 
 /* ---------- Reveal ---------- */
@@ -1083,7 +1084,7 @@ html.js [data-reveal].is-in {
   .nav a {
     padding: 14px 0;
     border-bottom: 1px dashed var(--line);
-    font-size: 15px;
+    font-size: 18px;
   }
 
   .nav a:last-child {
@@ -1131,11 +1132,11 @@ html.js [data-reveal].is-in {
   }
 
   .cat-card__title {
-    font-size: 23px;
+    font-size: 24px;
   }
 
   .cat-card__text {
-    font-size: 12.5px;
+    font-size: 14px;
   }
 }
 
@@ -1154,11 +1155,11 @@ html.js [data-reveal].is-in {
   }
 
   .cat-card__title {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .cat-card__text {
-    font-size: 13.5px;
+    font-size: 16px;
   }
 
   .quote {
@@ -1178,8 +1179,13 @@ html.js [data-reveal].is-in {
 
   .eyebrow {
     gap: 8px;
-    font-size: 9px;
+    font-size: 14px;
     letter-spacing: 0.15em;
+  }
+
+  .section-head h2,
+  .cat-card__title {
+    font-size: 18px;
   }
 
   .eyebrow::before {
@@ -1345,4 +1351,42 @@ html.js [data-reveal].is-in {
     opacity: 1;
     transform: none;
   }
+}
+
+/* На мобильном кнопка выглядит как текстовая ссылка «Примерыработ →» (как в карточках) */
+@media (max-width: 900px) {
+  .hero__actions .btn--primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #6d4f3c;
+  }
+
+  .hero__actions .btn--primary::after {
+    content: "→";
+    font-size: 14px;
+  }
+
+  .hero__actions .btn--primary:hover {
+    background: transparent;
+    border-color: transparent;
+    transform: none;
+    color: #6d4f3c;
+  }
+}
+
+/* Вторая полоса — после текста «об идее» */
+.stitch--after {
+  margin-top: clamp(48px, 7vw, 88px);
+  margin-bottom: clamp(48px, 6.5vw, 82px);
+}
+
+/* Тёмный фон под карточки — граница светлого/тёмного вместо нижней пунктирной линии */
+.cards-tint {
+  background: var(--paper-2);
+  padding: clamp(48px, 6.5vw, 82px) 0 clamp(56px, 7.5vw, 92px);
 }

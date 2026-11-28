@@ -164,6 +164,7 @@ a {
 .brand__name {
   font-family: var(--font-script);
   font-size: 24px;
+  color: #6d4f3c;
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: 0.01em;
@@ -175,7 +176,7 @@ a {
   line-height: 1;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--muted-soft);
+  color: #6d4f3c;
 }
 
 .nav {
@@ -316,6 +317,16 @@ a {
   margin-inline: auto;
 }
 
+.idea-text .section-head__sub + .section-head__sub {
+  margin-top: 1em;
+}
+
+.hero__actions .cat-card__link {
+  display: inline-flex;
+  margin-top: 0;
+  padding-top: 0;
+}
+
 .section-head__year {
   display: flex;
   align-items: center;
@@ -355,7 +366,7 @@ a {
 }
 
 .btn--primary {
-  background: var(--ink);
+  background: #6d4f3c;
   color: var(--cream);
 }
 
@@ -614,7 +625,7 @@ a {
   font-size: 15px;
   font-weight: 400;
   letter-spacing: 0.02em;
-  color: var(--ochre-deep);
+  color: #6d4f3c;
 }
 
 .cat-card__link::after {
