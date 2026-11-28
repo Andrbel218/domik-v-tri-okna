@@ -18,8 +18,8 @@
   --forest: #4e6a50;
   --brick: #8b3a31;
 
-  --font-body: "Marck Script", "Segoe Script", cursive;
-  --font-display: "Marck Script", "Segoe Script", cursive;
+  --font-body: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-script: "Marck Script", "Segoe Script", cursive;
 
   --radius: 22px;
