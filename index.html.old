@@ -19,7 +19,10 @@
   <meta property="og:image" content="https://andrbel218.github.io/domik-v-tri-okna/assets/img/hero-main.jpg">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="test2.css?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=23">
 
   <script type="application/ld+json">
   {
@@ -65,7 +68,7 @@
       <div class="container hero__grid">
         <div class="hero__content" data-reveal>
           <h1 class="visually-hidden">Домик в три оконца — штучные изделия ручной работы из дерева</h1>
-          <p class="hero__quote">Бывает, найдёшь <em>близкую сердцу вещь</em>, отвлечёшься на неё и <em>замедляется время</em>, стихает суета, радует…</p>
+          <p class="hero__quote">Бывает, найдёшь близкую сердцу вещь, отвлечёшься на неё и замедляется время, стихает суета, радует…</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#domiki">Примеры работ</a>
           </div>
@@ -85,20 +88,6 @@
           </div>
         </div>
       </div>
-      <nav class="hero__chips" aria-label="Разделы каталога">
-        <a class="hero__chip" href="#domiki">
-          <img src="assets/img/photos/214313-05-preview.webp" alt="" width="80" height="80" loading="lazy">
-          <span>Миниатюры</span>
-        </a>
-        <a class="hero__chip" href="#magnity">
-          <img src="assets/img/photos/214317-08-preview.webp" alt="" width="80" height="80" loading="lazy">
-          <span>Магниты</span>
-        </a>
-        <a class="hero__chip" href="#dekor">
-          <img src="assets/img/photos/214320-03-preview.webp" alt="" width="80" height="80" loading="lazy">
-          <span>Декор</span>
-        </a>
-      </nav>
       <div class="container">
         <div class="stitch"></div>
       </div>
@@ -108,20 +97,11 @@
       <div class="container">
         <div class="section-head section-head--center" data-reveal>
           <div class="idea-text">
-            <p class="section-head__sub">«Домик в три оконца» — это авторский проект, посвящённый сохранению образа старинных домов с характерной архитектурой.</p>
-            <p class="section-head__sub">Много лет фотографирую старинные домики, сохранившие свой прежний облик, с каждым кадром убеждаешься в их неповторимости при всей простоте и схожести на первый взгляд.</p>
-            <p class="section-head__sub">Такие дома сейчас всё чаще скрываются под сайдинг или не видны за глухими заборами, резные наличники и распашные фрамуги сменяются на белые квадраты стеклопакетов.</p>
-            <p class="section-head__sub">Сама идея сувенира — старинного домика на ладони — пришла во время реставрации столетнего дома. Захотелось передать его форму в новогодней или интерьерной миниатюре.</p>
-            <p class="section-head__sub">Каждый домик создаётся из дерева вручную, с росписью основных элементов.<br>Главный его замысел — дарить тепло, радость и отражать самобытную красоту настоящих таких домов.</p>
+            <p class="section-head__sub">Идея создания миниатюры «Домик в три оконца» появилась во время реставрации столетнего родового дома в городе Старая Купавна. В форме новогодней игрушки или сувенира домик дарит тепло, отражает самобытную красоту и неповторимость настоящих таких домов.</p>
             <p class="section-head__year"><span class="year-dot" aria-hidden="true"></span>2026<span class="year-dot" aria-hidden="true"></span></p>
           </div>
         </div>
 
-
-      </div>
-
-      <div class="cards-tint">
-        <div class="container">
         <div class="cards">
           <a class="cat-card" href="#domiki" data-reveal>
             <span class="cat-card__media">
@@ -155,7 +135,6 @@
               <span class="cat-card__link">Примеры работ</span>
             </span>
           </a>
-        </div>
         </div>
       </div>
     </section>
@@ -432,6 +411,6 @@
     <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Следующее фото">›</button>
   </dialog>
 
-  <script src="script.js?v=18" defer></script>
+  <script src="script.js?v=17" defer></script>
 </body>
 </html>
