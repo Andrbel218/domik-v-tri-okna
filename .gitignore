@@ -1,5 +1,6 @@
 .DS_Store
 .gh-token
+.idea
 /tmp/
 .playwright-mcp/
 assets/img/tmp/
