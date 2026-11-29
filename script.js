@@ -13,6 +13,26 @@
   setHeaderState();
   window.addEventListener("scroll", setHeaderState, { passive: true });
 
+  /* ---------- Hero parallax (mobile) ---------- */
+  const heroPhoto = document.querySelector(".hero__photo");
+  const mobileMotion = window.matchMedia("(max-width: 620px) and (prefers-reduced-motion: no-preference)");
+  let parallaxFrame = 0;
+
+  const updateParallax = () => {
+    parallaxFrame = 0;
+    if (!heroPhoto) return;
+    const shift = mobileMotion.matches ? Math.min(window.scrollY * 0.3, 40) : 0;
+    heroPhoto.style.setProperty("--hero-shift", `${shift.toFixed(1)}px`);
+  };
+
+  if (heroPhoto) {
+    updateParallax();
+    window.addEventListener("scroll", () => {
+      if (!parallaxFrame) parallaxFrame = requestAnimationFrame(updateParallax);
+    }, { passive: true });
+    mobileMotion.addEventListener("change", updateParallax);
+  }
+
   const closeMenu = () => {
     if (!header) return;
     header.classList.remove("nav-open");
