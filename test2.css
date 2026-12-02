@@ -2,6 +2,59 @@
    Домик в три оконца — сайт-визитка
    ========================================================= */
 
+/* На Android нет Times New Roman (подставляется более широкий Noto Serif).
+   Где Times есть — берётся системный через local() (правила ниже, они
+   приоритетнее), иначе грузится метрически совместимый Tinos. */
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/tinos-italic-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/tinos-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/tinos-bolditalic-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/tinos-bolditalic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 400;
+  src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT");
+}
+
+@font-face {
+  font-family: "Domik Serif";
+  font-style: italic;
+  font-weight: 700;
+  src: local("Times New Roman Bold Italic"), local("TimesNewRomanPS-BoldItalicMT");
+}
+
 :root {
   --paper: #faf3e7;
   --paper-2: #f4ead9;
@@ -18,9 +71,9 @@
   --forest: #4e6a50;
   --brick: #8b3a31;
 
-  --font-body: "Times New Roman", Times, serif;
-  --font-display: "Times New Roman", Times, serif;
-  --font-script: "Times New Roman", Times, serif;
+  --font-body: "Domik Serif", "Times New Roman", Times, serif;
+  --font-display: "Domik Serif", "Times New Roman", Times, serif;
+  --font-script: "Domik Serif", "Times New Roman", Times, serif;
 
   --radius: 22px;
   --shadow-soft: 0 24px 60px -40px rgba(60, 40, 20, 0.55);
@@ -34,6 +87,7 @@
 }
 
 html {
+  color-scheme: only light;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
@@ -1448,6 +1502,7 @@ html.js [data-reveal].is-in {
   .hero {
     display: flex;
     flex-direction: column;
+    min-height: calc(100vh - 60px);
     min-height: calc(100svh - 60px - env(safe-area-inset-top));
     padding-top: 6px;
     padding-bottom: max(10px, env(safe-area-inset-bottom));
@@ -1479,7 +1534,8 @@ html.js [data-reveal].is-in {
     border-radius: 28px;
     background: #2e211b;
     height: 100%;
-    min-height: clamp(440px, calc(100svh - 188px), 680px);
+    min-height: 440px;
+    min-height: clamp(360px, calc(100svh - 188px), 680px);
     transform: none;
     box-shadow: 0 30px 60px -32px rgba(60, 40, 20, 0.7);
   }
@@ -1609,5 +1665,32 @@ html.js [data-reveal].is-in {
 
   .stitch {
     margin-top: 40px;
+  }
+}
+
+/* Экраны уже 360px: подпись в шапке остаётся в одну строку */
+@media (max-width: 359px) {
+  .header__inner {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+
+  .brand__mark {
+    height: 28px;
+  }
+
+  .brand__name {
+    font-size: min(20px, 6vw);
+  }
+
+  .brand__note {
+    font-size: min(11px, 3vw);
+  }
+
+  .hero__chip {
+    font-size: min(16px, 4.7vw);
   }
 }
